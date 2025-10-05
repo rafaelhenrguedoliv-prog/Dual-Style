@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tênis Store</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f8f8f8;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #000;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+      font-size: 24px;
+      letter-spacing: 1px;
+    }
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 40px;
+    }
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      overflow: hidden;
+      text-align: center;
+      transition: transform 0.2s;
+    }
+    .card:hover {
+      transform: scale(1.03);
+    }
+    .card img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+    }
+    .card h3 {
+      margin: 15px 0 5px;
+      font-size: 20px;
+    }
+    .card p {
+      color: #555;
+      font-size: 16px;
+      margin-bottom: 10px;
+    }
+    .btn {
+      display: inline-block;
+      background: #000;
+      color: #fff;
+      padding: 10px 15px;
+      margin-bottom: 15px;
+      border-radius: 5px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: #333;
+    }
+  </style>
+</head>
+<body>
+  <header>🏆 Tênis Store</header>
+  <div class="container">
+    <div class="card">
+      <img src="https://via.placeholder.com/400x250?text=Tênis+1" alt="Tênis 1">
+      <h3>Tênis Nike Air</h3>
+      <p>R$ 399,90</p>
+      <a href="#" class="btn">Ver mais</a>
+    </div>
+    <div class="card">
+      <img src="https://via.placeholder.com/400x250?text=Tênis+2" alt="Tênis 2">
+      <h3>Tênis Adidas Run</h3>
+      <p>R$ 349,90</p>
+      <a href="#" class="btn">Ver mais</a>
+    </div>
+    <div class="card">
+      <img src="https://via.placeholder.com/400x250?text=Tênis+3" alt="Tênis 3">
+      <h3>Tênis Puma Street</h3>
+      <p>R$ 299,90</p>
+      <a href="#" class="btn">Ver mais</a>
+    </div>
+  </div>
+</body>
+</html>
